@@ -74,7 +74,7 @@ postorder traversal(left->right->root):8,12,10,17,25,20,15
 height=2
 '''
 
-class Node:
+class TreeNode:
     def __init__(self, data, left=None, right=None):
         self.data = data
         self.left = left
@@ -88,18 +88,21 @@ def inorder(root):
     print(root.data, end=" ")
     inorder(root.right)
 
+def insert(root,key):
+    if root is None:
+        return TreeNode(key)
+    if key<root.data:
+        root.left=insert(root.left,key)
+    else:
+        root.right=insert(root.right,key)
+    return root
 
-root = Node(15)
-root.left = Node(10)
-root.right = Node(20)
-root.left.left = Node(8)
-root.left.right = Node(12)
-root.right.left = Node(17)
-root.right.right = Node(25)
-
+root =None
+lst=[15, 10, 20, 8, 12, 17, 25]
+for x in lst:
+    root=insert(root,x)
 inorder(root)
 print()
-
 
 #Q5:(Hashing) A hash table of size 7 uses h(k) = k mod 7 with linear probing. Insert 10, 17, 24, 3, 14 in this order. Write the final table (index → key). Then find the number of probes in an unsuccessful search for key 31, counting the probe that hits the empty slot.
 '''
