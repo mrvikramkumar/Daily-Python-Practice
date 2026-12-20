@@ -87,4 +87,7 @@ for i in range(n):
 soln:
 for each i, j runs for n times and i itself run for n times 
 so the time complexity=O(n*n)=O(n^2)
+in day 4 both the loops are run for n times so the complexity is O(n+n)=O(n)
+but here j run for n times for each value of i whereas i itself run for n times
+
 '''
