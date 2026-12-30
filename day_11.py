@@ -34,7 +34,7 @@ class ListNode:
 
 def delete_value(head,x):
     if head.data==x:
-        head=current.next
+        head=head.next
         return head
     current=head
     while current!=None:
@@ -44,6 +44,8 @@ def delete_value(head,x):
                 return head
             else:
                 current=current.next
+        else:
+            current=current.next
     return head
 
 def print_list(head):
@@ -62,7 +64,7 @@ n3.next=n4
 head=n1
 head=delete_value(head,3)
 print_list(head)
-head=delete_value(head,1)
+head=delete_value(head,5)
 print_list(head)
 
 #Q4:(Tree) Write max_value(root) using recursion. Tree: root 4, left 2, right 9 (right child has a left child 7). Print the result.

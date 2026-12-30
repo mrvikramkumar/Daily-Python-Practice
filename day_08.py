@@ -47,8 +47,8 @@ q.enqueue(1)
 q.enqueue(2)
 q.enqueue(3)
 q.dequeue()
-print(q.size)
-print(q.is_empty)
+print(q.size())
+print(q.is_empty())
 
 #Q3:(Linked List) Write insert_at_start(head, value) returning the new head. Build 2→3, insert 1, print the list.
 
@@ -108,5 +108,5 @@ for i in range(n):
 
 soln:
 total work(w)=1+2+3+4+5+......+n=n(n+1)/2=(n^2+n)/2
-time complexity=O((n^2+n)/2)=O(n^2) removing 2 and n due to dominant property
+time complexity=O((n^2-n)/2)=O(n^2) removing 2 and n due to dominant property
 '''

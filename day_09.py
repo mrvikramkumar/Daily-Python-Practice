@@ -16,7 +16,8 @@ def eval_postfix(exp):
                 stack.append(b*a)
             elif ch=="/":
                 stack.append(b/a)
-
+    return stack 
+    
 print(eval_postfix("3 4 + 2 *"))
 
 #Q2:(Queue) Write reverse_queue(q) using a stack: dequeue everything into the stack, then enqueue it back. Test on [1, 2, 3].

@@ -84,7 +84,7 @@ while i<n:
 soln:
 i=1,2,4,8,16,.........n
 so let after kth term i would be greater than or equal to  n, so 
-2^k<=n 
+2^k>=n 
 for simplification let 2^k=n
 taking log_2 both side we get
 log_2(2^k)=log_2(n)

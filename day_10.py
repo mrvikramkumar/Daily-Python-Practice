@@ -89,7 +89,7 @@ def insert(root,x):
     if x<root.data:
         root.left=insert(root.left,x)
         return root
-    elif x>=root:
+    elif x>=root.data:
         root.right=insert(root.right,x)
         return root
 
